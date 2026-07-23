@@ -59,9 +59,3 @@ I'm currently completing a Tecnólogo em Segurança da Informação at UCB and a
 ### Roadmap
 
 * Long term track: SANS SEC565 → SEC599 → SEC699 → FOR578
-
----
-
-### Get in touch
-
-Reach me through [LinkedIn](www.linkedin.com/in/higor-silva-sec) or follow the technical write ups on [Medium](https://medium.com/@higorsilva1816).

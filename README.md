@@ -64,4 +64,4 @@ I'm currently completing a Tecnólogo em Segurança da Informação at UCB and a
 
 ### Get in touch
 
-Reach me through [LinkedIn](https://www.linkedin.com/in/higor-silvasec) or follow the technical write ups on [Medium](https://medium.com/@higor1912).
+Reach me through [LinkedIn](www.linkedin.com/in/higor-silva-sec) or follow the technical write ups on [Medium](https://medium.com/@higorsilva1816).

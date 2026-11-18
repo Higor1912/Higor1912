@@ -19,7 +19,7 @@ I work independently as a Cyber Threat Intelligence analyst under my own framewo
 
 My guiding principle across every project: **detection gaps are not failures of the lab, they are its most valuable output.**
 
-I'm currently completing a Tecnólogo em Segurança da Informação at UCB and a postgraduate specialization in offensive security and cyber intelligence at UFPE, while building a portfolio aimed at the European cybersecurity job market.
+I'm currently completing a Tecnólogo em Segurança da Informação at UCB.
 
 ---
 

@@ -1,61 +1,65 @@
-<h1 align="center">Hi, I'm Higor 👋</h1>
-<h3 align="center">Cyber Threat Intelligence Analyst | TLOA Framework Creator</h3>
+Hi, I’m Higor 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/higor-silvasec">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@higor1912">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Base-Pernambuco%2C%20Brazil-blue" />
-</p>
+Cyber Threat Intelligence · Offensive Security
 
----
+I’m an Information Security student and volunteer Cyber Threat Intelligence researcher based in Brazil.
 
-### About me
+My work focuses on researching threats and adversary techniques, documenting technical findings, and exploring how threat intelligence can guide offensive security exercises in controlled lab environments.
 
-I work independently as a Cyber Threat Intelligence analyst under my own framework, **TLOA (Threat-Led Offensive Audit)**, combining operational CTI (IOC enrichment, campaign tracking, MITRE ATT&CK mapping, MISP/TheHive integration) with hands on offensive security execution (Active Directory attacks, Kerberoasting, lateral movement, C2 emulation).
+Portfolio · LinkedIn · Medium
 
-My guiding principle across every project: **detection gaps are not failures of the lab, they are its most valuable output.**
+⸻
 
-I'm currently completing a Tecnólogo em Segurança da Informação at UCB.
+Areas of Interest
 
----
+* Cyber Threat Intelligence: threat research, malware investigations, OSINT, adversary analysis and ATT&CK mapping.
+* Offensive Security: Active Directory security, technique execution and adversary-inspired lab exercises.
+* Threat-led Research: using documented adversary behavior to guide technical experiments and structured reporting.
 
-### What I'm working on
+⸻
 
-* 🔍 A structured series of malware investigations using VirusTotal Graph, covering families such as Mirai, ValleyRAT, WannaCry, Gh0stRAT and Vidar, published as full technical reports in Portuguese and English summaries on Medium
-* 🧪 Hands on malware analysis in Flare VM, most recently on PhantomStealer
-* 🛠️ `vt_enricher`, a Python module integrating VirusTotal, MalwareBazaar, ThreatFox and Hybrid Analysis, with automated MITRE ATT&CK TTP mapping
-* 📡 `contribute.py`, a publishing workflow that pushes enriched IOC events into MISP with TLP tagging
-* 📚 Preparing for the SC-200 certification and studying KQL fundamentals
+Selected Projects
 
----
+Project	Description
+Threat Intelligence Reports	Technical investigations and threat research based on public sources, including VirusTotal Graph investigations.
+TLOA Framework	Documentation of my personal methodology for organizing threat-informed exercises in controlled lab environments.
+TLOA Lab Exercises	Offensive security exercises in an isolated Active Directory environment, mapped to MITRE ATT&CK.
 
-### Featured projects
+More projects and research are available in my portfolio.
 
-| Repository | Description |
-|---|---|
-| [TLOA Framework](https://github.com/Higor1912/TLOA-Framework) | Personal cybersecurity framework built around threat intelligence driven attack simulation, detection validation and incident response, grounded in MITRE ATT&CK |
-| [Threat Intel Reports](https://github.com/Higor1912/Threat-Intel-Reports) | Technical threat intelligence reports based on real world analysis, OSINT and MITRE ATT&CK |
-| [TLOA Lab Exercises](https://github.com/Higor1912/TLOA-Lab-Exercises) | Offensive security exercises mapped to MITRE ATT&CK inside the TLOA home lab (Active Directory, Kerberoasting, lateral movement) |
-| [TLOA IR Cases](https://github.com/Higor1912/TLOA-IR-Cases) | Incident response case studies, including pass the hash lateral movement scenarios |
-| [Malware Analysis Reports](https://github.com/Higor1912/Malware-Analysis-Reports) | Static and behavioral malware analysis reports produced during CTI research |
-| [Red Team Exercise Veritas](https://github.com/Higor1912/red-team-exercise-veritas) | TIBER EU aligned adversary emulation exercise against a fictional financial firm, based on FIN7 tradecraft |
+⸻
 
----
+Case Studies
 
-### Certifications
+* Black Basta: execution of ATT&CK-mapped techniques in an isolated Active Directory lab, documenting individual results and limitations.
+* Salt Typhoon-inspired scenario: post-compromise behavior experiments in Windows and Active Directory, including Wazuh telemetry observations.
 
-* IBM, Incident Response and Digital Forensics
-* Fortinet, NSE 2 Certified in Cybersecurity
-* Google, Threat Intelligence
-* Google, Cloud Security Risks: Identify and Protect Against Threats
-* Google, Strategies for Cloud Security Risk Management
-* Cisco Networking Academy, Junior Cybersecurity Analyst
-* Cisco Networking Academy, Cyber Threat Management
+These are controlled lab studies, not reproductions of real-world intrusions or complete adversary emulations.
 
-### Roadmap
+⸻
 
-* Long term track: SANS SEC565 → SEC599 → SEC699 → FOR578
+TLOA
+
+TLOA (Threat-Led Offensive Audit) is a personal methodology I developed to organize my lab work around four main steps:
+
+1. Intelligence
+2. Execution
+3. Observation
+4. Documentation
+
+It is a learning and research methodology, not an externally validated framework.
+
+Read the documentation.
+
+⸻
+
+Background
+
+* Information Security Technology degree — UCB (in progress).
+* Volunteer CTI Researcher — Cybersecurity Reach Foundation (CSRF).
+* Portuguese — Native.
+* English — Intermediate, focused on technical reading and writing.
+
+⸻
+
+Research, technical documentation and controlled lab experimentation.
